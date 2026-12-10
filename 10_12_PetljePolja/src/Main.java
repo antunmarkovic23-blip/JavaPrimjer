@@ -1,15 +1,30 @@
+import java.util.Scanner;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        // Napišite Java program koji na ekranu ispisuje pravokutnik sastavljen od zvjezdica (*) dimenzije 4 retka i 7 stupaca
+        /*
+         *******
+         *****
+         *****
+         *****
+         */
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Unesi broj redaka:");
+        int redovi = sc.nextInt();
+        System.out.println("Unesi broj stupaca:");
+        int stupci = sc.nextInt();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        //vanjska petlja koja ispisuje retke
+        for (int i = 1; i <= redovi; i++) {
+            //unutarnja petlja koja ispisuje zvjezdice u retku
+            for (int j = 1; j <= stupci; j++) {
+
+                System.out.print("*");
+            }
+            System.out.println();  //prebacuje ispis u novi red
         }
     }
 }

@@ -1,3 +1,5 @@
+package model;
+
 import java.time.LocalDateTime;
 
 public class vrijeme {
@@ -7,7 +9,7 @@ public class vrijeme {
         System.out.println("Dan: " + dt.getDayOfMonth());
         System.out.println("Mjesec: " + dt.getMonth());
         System.out.println("Sat: " + dt.getHour());
-        System.out.println("Trenutno vrijeme: " + dt);
+        System.out.println("Trenutno model.vrijeme: " + dt);
 
     }
 }
